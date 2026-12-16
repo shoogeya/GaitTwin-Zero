@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2E6B5E"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="470" rx="24" fill="#F4F8F6"/>
+
+  <text x="48" y="64" font-size="34" font-weight="700" fill="#16332C">GaitTwin-Zero</text>
+  <text x="48" y="98" font-size="18" fill="#4A5C57">From a phone video to walking-timing indicators, entirely on the phone.</text>
+
+  <!-- Card 1: video -->
+  <g transform="translate(48,130)">
+    <rect width="250" height="250" rx="18" fill="#FFFFFF" stroke="#D5E3DE"/>
+    <rect x="80" y="22" width="90" height="160" rx="14" fill="#16332C"/>
+    <rect x="87" y="36" width="76" height="132" rx="4" fill="#DDEFE9"/>
+    <!-- walking stick figure, side view -->
+    <g stroke="#16332C" stroke-width="4" stroke-linecap="round" fill="none">
+      <circle cx="125" cy="62" r="8" fill="#16332C"/>
+      <line x1="125" y1="70" x2="125" y2="110"/>
+      <line x1="125" y1="82" x2="112" y2="100"/>
+      <line x1="125" y1="82" x2="138" y2="98"/>
+      <line x1="125" y1="110" x2="110" y2="150"/>
+      <line x1="125" y1="110" x2="142" y2="148"/>
+    </g>
+    <circle cx="150" cy="44" r="5" fill="#D64545"/>
+    <text x="125" y="212" font-size="19" font-weight="700" fill="#16332C" text-anchor="middle">1  Walking video</text>
+    <text x="125" y="236" font-size="15" fill="#4A5C57" text-anchor="middle">record or import, side-on</text>
+  </g>
+
+  <!-- Card 2: pose -->
+  <g transform="translate(332,130)">
+    <rect width="250" height="250" rx="18" fill="#FFFFFF" stroke="#D5E3DE"/>
+    <g stroke-width="4" stroke-linecap="round">
+      <line x1="125" y1="40" x2="125" y2="92" stroke="#9AA9A4"/>
+      <line x1="112" y1="92" x2="138" y2="92" stroke="#9AA9A4"/>
+      <line x1="112" y1="92" x2="100" y2="132" stroke="#2E7DD1"/>
+      <line x1="100" y1="132" x2="92" y2="170" stroke="#2E7DD1"/>
+      <line x1="92" y1="170" x2="110" y2="172" stroke="#2E7DD1"/>
+      <line x1="138" y1="92" x2="150" y2="130" stroke="#E07A1F"/>
+      <line x1="150" y1="130" x2="146" y2="168" stroke="#E07A1F"/>
+      <line x1="146" y1="168" x2="164" y2="170" stroke="#E07A1F"/>
+    </g>
+    <circle cx="125" cy="32" r="9" fill="#9AA9A4"/>
+    <g fill="#FFFFFF" stroke-width="3">
+      <circle cx="112" cy="92" r="6" stroke="#2E7DD1"/><circle cx="100" cy="132" r="6" stroke="#2E7DD1"/>
+      <circle cx="92" cy="170" r="6" stroke="#2E7DD1"/><circle cx="110" cy="172" r="5" stroke="#2E7DD1"/>
+      <circle cx="138" cy="92" r="6" stroke="#E07A1F"/><circle cx="150" cy="130" r="6" stroke="#E07A1F"/>
+      <circle cx="146" cy="168" r="6" stroke="#E07A1F"/><circle cx="164" cy="170" r="5" stroke="#E07A1F"/>
+    </g>
+    <text x="125" y="212" font-size="19" font-weight="700" fill="#16332C" text-anchor="middle">2  Pose on the phone</text>
+    <text x="125" y="236" font-size="15" fill="#4A5C57" text-anchor="middle">MediaPipe leg landmarks</text>
+  </g>
+
+  <!-- Card 3: heel signal -->
+  <g transform="translate(616,130)">
+    <rect width="250" height="250" rx="18" fill="#FFFFFF" stroke="#D5E3DE"/>
+    <line x1="28" y1="160" x2="222" y2="160" stroke="#D5E3DE" stroke-width="2"/>
+    <polyline points="28,158.9 30,156.8 32,151.9 34,144.8 36,135.9 38,125.9 40,115.6 42,105.8 44,97.2 46,90.6 48,86.4 50,85.0 52,86.4 54,90.6 56,97.2 58,105.8 60,115.6 62,125.9 64,135.9 66,144.8 68,151.9 70,156.8 72,158.9 74,158.2 76,154.7 78,148.6 80,140.5 82,131.0 84,120.7 86,110.6 88,101.3 90,93.7 92,88.2 94,85.4 96,85.4 98,88.2 100,93.7 102,101.3 104,110.6 106,120.7 108,131.0 110,140.5 112,148.6 114,154.7 116,158.2 118,158.9 120,156.8 122,151.9 124,144.8 126,135.9 128,125.9 130,115.6 132,105.8 134,97.2 136,90.6 138,86.4 140,85.0 142,86.4 144,90.6 146,97.2 148,105.8 150,115.6 152,125.9 154,135.9 156,144.8 158,151.9 160,156.8 162,158.9 164,158.2 166,154.7 168,148.6 170,140.5 172,131.0 174,120.7 176,110.6 178,101.3 180,93.7 182,88.2 184,85.4 186,85.4 188,88.2 190,93.7 192,101.3 194,110.6 196,120.7 198,131.0 200,140.5 202,148.6 204,154.7 206,158.2 208,158.9 210,156.8 212,151.9 214,144.8 216,135.9 218,125.9 220,115.6 222,105.8" fill="none" stroke="#2E6B5E" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="50" cy="85" r="7" fill="#2E7DD1"/>
+    <circle cx="140" cy="85" r="7" fill="#2E7DD1"/>
+    <circle cx="95" cy="85" r="7" fill="#E07A1F"/>
+    <circle cx="185" cy="85" r="7" fill="#E07A1F"/>
+    <g stroke="#4A5C57" stroke-width="1.5" stroke-dasharray="4 4">
+      <line x1="50" y1="96" x2="50" y2="160"/><line x1="95" y1="96" x2="95" y2="160"/>
+      <line x1="140" y1="96" x2="140" y2="160"/><line x1="185" y1="96" x2="185" y2="160"/>
+    </g>
+    <text x="72" y="182" font-size="13" fill="#4A5C57" text-anchor="middle">step</text>
+    <text x="117" y="182" font-size="13" fill="#4A5C57" text-anchor="middle">step</text>
+    <text x="162" y="182" font-size="13" fill="#4A5C57" text-anchor="middle">step</text>
+    <text x="125" y="212" font-size="19" font-weight="700" fill="#16332C" text-anchor="middle">3  Heel strikes</text>
+    <text x="125" y="236" font-size="15" fill="#4A5C57" text-anchor="middle">steps found in the heel signal</text>
+  </g>
+
+  <!-- Card 4: report -->
+  <g transform="translate(900,130)">
+    <rect width="250" height="250" rx="18" fill="#FFFFFF" stroke="#D5E3DE"/>
+    <rect x="40" y="30" width="170" height="150" rx="12" fill="#F4F8F6" stroke="#D5E3DE"/>
+    <text x="56" y="62" font-size="15" fill="#16332C">Cadence</text>
+    <rect x="56" y="70" width="120" height="8" rx="4" fill="#2E6B5E"/>
+    <text x="56" y="100" font-size="15" fill="#16332C">Step time</text>
+    <rect x="56" y="108" width="90" height="8" rx="4" fill="#2E6B5E"/>
+    <rect x="56" y="134" width="138" height="28" rx="14" fill="#BDEBDD"/>
+    <text x="125" y="153" font-size="14" font-weight="600" fill="#16332C" text-anchor="middle">Data quality check</text>
+    <text x="125" y="212" font-size="19" font-weight="700" fill="#16332C" text-anchor="middle">4  Simple report</text>
+    <text x="125" y="236" font-size="15" fill="#4A5C57" text-anchor="middle">saved on the phone</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#2E6B5E" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="302" y1="255" x2="326" y2="255"/>
+    <line x1="586" y1="255" x2="610" y2="255"/>
+    <line x1="870" y1="255" x2="894" y2="255"/>
+  </g>
+
+  <!-- footer -->
+  <rect x="48" y="404" width="1102" height="44" rx="22" fill="#DDEFE9"/>
+  <g transform="translate(76,414)" fill="none" stroke="#2E6B5E" stroke-width="2.5">
+    <rect x="0" y="10" width="18" height="14" rx="3" fill="#2E6B5E"/>
+    <path d="M4,10 V6 a5,5 0 0 1 10,0 V10"/>
+  </g>
+  <text x="108" y="432" font-size="16" fill="#16332C">Works offline · no internet permission · video never leaves the phone</text>
+  <text x="1130" y="432" font-size="15" fill="#4A5C57" text-anchor="end">Research prototype, not a medical device</text>
+</svg>
